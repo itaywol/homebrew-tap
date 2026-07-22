@@ -5,13 +5,13 @@
 class Adeptability < Formula
   desc "Cross-harness AI skill portability CLI"
   homepage "https://github.com/itaywol/adeptability"
-  version "1.8.1"
+  version "1.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/itaywol/adeptability/releases/download/v1.8.1/adeptability_1.8.1_darwin_amd64.tar.gz"
-      sha256 "f04d32cd2f8049fe1761621b0bac9a0c6a5c9e4744e4508f8b4aa0556f840f36"
+      url "https://github.com/itaywol/adeptability/releases/download/v1.9.0/adeptability_1.9.0_darwin_amd64.tar.gz"
+      sha256 "b7e9bffd05cf63f70b31ec04ee435d816f853bd2968c9e82dd5916f2b64482dd"
 
       define_method(:install) do
         bin.install "adept"
@@ -19,8 +19,8 @@ class Adeptability < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/itaywol/adeptability/releases/download/v1.8.1/adeptability_1.8.1_darwin_arm64.tar.gz"
-      sha256 "f00cf87b21a6871fd25c8d5bca8427137f3cd1beb145ccd27e82aebb1f270b90"
+      url "https://github.com/itaywol/adeptability/releases/download/v1.9.0/adeptability_1.9.0_darwin_arm64.tar.gz"
+      sha256 "d22c094b4d9eb9b39bd0325d30742594f4c3a3c27f76fcd7f56ddba8d1e38815"
 
       define_method(:install) do
         bin.install "adept"
@@ -31,16 +31,16 @@ class Adeptability < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/itaywol/adeptability/releases/download/v1.8.1/adeptability_1.8.1_linux_amd64.tar.gz"
-      sha256 "6e9c94c63e5cf0d7ce04dddb948229eaa7a536eb95373ea20cbcfe0b90ebc2e1"
+      url "https://github.com/itaywol/adeptability/releases/download/v1.9.0/adeptability_1.9.0_linux_amd64.tar.gz"
+      sha256 "99c93c1a89add98a92ee74ca3eaadea0fb69a2b3c4b737d8e25f37802b57d646"
       define_method(:install) do
         bin.install "adept"
         generate_completions_from_executable(bin/"adept", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/itaywol/adeptability/releases/download/v1.8.1/adeptability_1.8.1_linux_arm64.tar.gz"
-      sha256 "26038c5dfc0e54c63b68204076ed6157fd37889000b013f4cc344fe744c9f087"
+      url "https://github.com/itaywol/adeptability/releases/download/v1.9.0/adeptability_1.9.0_linux_arm64.tar.gz"
+      sha256 "2e92fd9c43afde2483be1325438e51a2342ee227f091978ea63bed2f9b0b728f"
       define_method(:install) do
         bin.install "adept"
         generate_completions_from_executable(bin/"adept", "completion")
