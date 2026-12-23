@@ -1,28 +1,28 @@
 class Lazyhand < Formula
-  desc "Agentic workflows with an embedded Lua harness runtime"
+  desc "Agentic workflows with an embedded Lua workflow runtime"
   homepage "https://lazyhand.ai"
-  version "0.3.0"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/itaywol/lazyhand/releases/download/v0.3.0/lazyhand-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f81fac755558ef32ebb2746659c8303310810fa2feba32fa37434b43a9492d5b"
+      url "https://github.com/itaywol/lazyhand/releases/download/v0.4.0/lazyhand-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "746caf9d13b4d80a251434145444117fdcb2d88b97be6126a495945055c9a4a0"
     end
     on_intel do
-      url "https://github.com/itaywol/lazyhand/releases/download/v0.3.0/lazyhand-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c596b0176edf047e83fbff245da09e9995d8ceed4f1be60b6757535d76da3a3c"
+      url "https://github.com/itaywol/lazyhand/releases/download/v0.4.0/lazyhand-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "46082749669f62246097ccf3024dbf4c681624491e2bb0782709a475c534d858"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/itaywol/lazyhand/releases/download/v0.3.0/lazyhand-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "bdd4f27eb20f0f31a87968121df940bf3e597b9d5db3202498f9f7bc1f010af4"
+      url "https://github.com/itaywol/lazyhand/releases/download/v0.4.0/lazyhand-v0.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ae3ea4cc1096f1bec3903bddfb45cf60ceb58b641de6f8bc3f5731c949775ab8"
     end
     on_intel do
-      url "https://github.com/itaywol/lazyhand/releases/download/v0.3.0/lazyhand-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7bcac99a9d8e9153d2ff32cd9d8bc8bb42e7d581e5dfefd7b6290648ecef7801"
+      url "https://github.com/itaywol/lazyhand/releases/download/v0.4.0/lazyhand-v0.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5dada7fff2ea69e3636cc222c010e56dac2a2ad8eba010697b7f7b8afb8811c3"
     end
   end
 
